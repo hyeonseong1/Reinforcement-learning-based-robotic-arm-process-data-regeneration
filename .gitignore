@@ -1,0 +1,26 @@
+# Local datasets and generated experiment artifacts
+Dataset/
+outputs/
+
+# Model checkpoints and rendered media
+*.pt
+*.pth
+*.ckpt
+*.mp4
+*.avi
+*.mov
+
+# Python caches and environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+*.swp
